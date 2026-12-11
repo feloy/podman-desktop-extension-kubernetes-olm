@@ -260,8 +260,8 @@ importers:
         specifier: 1.30.5
         version: 1.30.5(svelte-fa@4.0.4(svelte@5.57.3(@typescript-eslint/types@8.72.1)))(svelte@5.57.3(@typescript-eslint/types@8.72.1))
       '@podman-desktop/webview-api':
-        specifier: 1.30.7
-        version: 1.30.7
+        specifier: 1.31.0
+        version: 1.31.0
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7
         version: 7.3.1(svelte@5.57.3(@typescript-eslint/types@8.72.1))(vite@8.3.8(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1))
@@ -602,8 +602,8 @@ packages:
       svelte: ^4.0.0 || ^5.0.0
       svelte-fa: ^4.0.0
 
-  '@podman-desktop/webview-api@1.30.7':
-    resolution: {integrity: sha512-W1sbEK/7j+Fvbfcoeb9Fc4xJ1A0qeag30v9ZDIGtb/AOWKBQCCzOQSsbp5XUrqSjFTvASDoKTOpmX8mTljV2aA==}
+  '@podman-desktop/webview-api@1.31.0':
+    resolution: {integrity: sha512-dd3uupbOAna22/P1ROGIVdLOXvuo0ROlsG7ycnqyUhYPNTuiRkHQhpri66VaHtrfbd3ASuHK+7KjgW5gPY5EKw==}
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     resolution: {integrity: sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==}
@@ -3533,7 +3533,7 @@ snapshots:
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
       '@emnapi/wasi-threads': 2.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@emnapi/runtime@1.10.0':
@@ -3543,7 +3543,7 @@ snapshots:
 
   '@emnapi/runtime@2.0.0-beta.2':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@emnapi/wasi-threads@1.2.1':
@@ -3553,7 +3553,7 @@ snapshots:
 
   '@emnapi/wasi-threads@2.2.0':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
     optional: true
 
   '@eslint-community/eslint-utils@4.10.1(eslint@10.14.0(jiti@2.7.0)(supports-color@10.2.2))':
@@ -3772,7 +3772,7 @@ snapshots:
       svelte: 5.57.3(@typescript-eslint/types@8.72.1)
       svelte-fa: 4.0.4(svelte@5.57.3(@typescript-eslint/types@8.72.1))
 
-  '@podman-desktop/webview-api@1.30.7': {}
+  '@podman-desktop/webview-api@1.31.0': {}
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     optional: true
