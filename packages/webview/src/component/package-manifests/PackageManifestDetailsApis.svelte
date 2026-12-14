@@ -57,8 +57,9 @@ function title(api: ProvidedApiInfo): string {
           <div class="pt-2">
             <!-- collapsed by default: an example can be long -->
             <Expandable expanded={false}>
-              {#snippet title()}<span class="font-semibold">Example{example.name ? `: ${example.name}` : ''}</span
-                >{/snippet}
+              {#snippet title()}<span class="font-semibold">
+                  Example{example.name ? `: ${example.name}` : ''}
+                </span>{/snippet}
               {#if example.description}
                 <p class="pb-1">{example.description}</p>
               {/if}
